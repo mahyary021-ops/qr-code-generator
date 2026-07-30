@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QR Code Generator</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+<div class="bg-logo"></div>
+<div class="container">
+  <h1>QR Code Generator</h1>
+  <input type="text" id="text-input" placeholder="Enter text or URL">
+  <button onclick="generateQR()">Generate</button>
+  <div id="qrcode"></div>
+  <button id="download-btn" onclick="downloadQR()" style="display:none;">Download</button>
+</div>
+
+<footer class="footer">
+  <img src="logo.png" alt="logo" class="footer-logo">
+  <div class="footer-text">
+    <a href="https://www.linkedin.com/in/mahyar-yaghoobalipour-a56571177/" target="_blank" rel="noopener" class="footer-name">Mahyar Yaghoobalipour</a>
+    <a href="mailto:mahyary021@gmail.com" class="footer-email">mahyary021@gmail.com</a>
+  </div>
+  <img src="logo.png" alt="logo" class="footer-logo">
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
